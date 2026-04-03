@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+
+    <!-- 文字コード -->
+    <meta charset="UTF-8">
+
+    <!-- ブラウザで表示されるタイトル -->
+    <title>TSUTSUMU 採用サイト</title>
+
+    <!-- スタイルシート -->
+    <link href="assets/css/reset.min.css" rel="stylesheet" type="text/css">
+    <link href="assets/css/style.css" rel="stylesheet" type="text/css">
+
+    <!-- 表示領域をデバイス依存にする、viewportを設定する -->
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=0,viewport-fit=cover">
+    <!-- フォント -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+    <!-- slider ライブラリ -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js" defer></script>
+
+  <script src="assets/js/slider.js" defer></script>
+  <script src="assets/js/line-animation.js" defer></script>
+
+  </head>
+
+  <body>
+    <header class="site-header background-image">
+
+        <div class="header-inner">
+          <div class="logo">
+              <a href="#"><img src="assets/images/logo.png" alt="logo"></a>
+              <p>採用サイト</p>
+          </div>
+          <div class="menu-wrapper">
+            <input type="checkbox" id="menu-toggle" hidden>
+        
+            <label class="menu-icon" for="menu-toggle">
+              <span></span>
+              <span></span>
+              <span></span>
+            </label>
+        
+            <div class="overlay"></div>
+
+
+            <nav class="nav-wrap">
+              <ul>
+                <li><a href="#about">わたしたちについて</a></li>
+                <li><a href="#service">事業を知る</a></li>
+                <li><a href="#members">人を知る</a></li>
+                <li><a href="#work-env">環境を知る</a></li>
+                <li><a href="#recruit">募集職種を知る</a></li>
+            </ul>
+
+              <a href="#" target="_blank" rel="noopener" class="btn-primary">エントリーする</a>
+
+            </nav> 
+
+            <nav class="nav-wrap-sp">
+              <ul>
+                  <li><a href="#top">TOPに戻る</a></li>
+                  <li><a href="#about">わたしたちについて</a></li>
+                  <li><a href="#service">事業を知る</a></li>
+                  <li><a href="#members">人を知る</a></li>
+                  <li><a href="#work-env">環境を知る</a></li>
+                  <li><a href="#recruit">募集職種を知る</a></li>
+                  <li><a href="#" target="_blank" rel="noopener" class="btn-primary" id="btn-color-sp">エントリーする</a></li>
+              </ul>
+            </nav> 
+
+          </div>  
+
+      </div>
+    </header>
+
+
+    <main>
+      <section id="top" class="mainvisual background-image">
+        <div class="main-image">
+          <div class="main-img-left">
+            <img class="fv-anim fv-left" src="assets/images/baby-image.png" alt="メイン画像左">
+          </div>
+          <div class="main-img-right">
+            <img class="fv-anim fv-right" src="assets/images/main-image-right.png" alt="メイン画像右">
+          </div>
+        </div>
+        
+        <div class="main-text fv-anim fv-text">
+          <h1>
+            <span class="main-catch">やさしさを、仕事にする。</span>
+            <span class="main-catch-sub">赤ちゃんと家族の毎日を想い、<br class="sp-br">ものづくりに向き合う仲間を募集しています。</span>
+          </h1>
+        </div>
+
+      </section>
+      <section id="about" class="about section">
+        <div class="container sp-container">
+          <h2 class="section-title line">わたしたちについて</h2>
+          
+          <div class="about-inner">
+              <div class="about-left">
+              <p class="section-desc">TSUTSUMUでは、あかちゃんがやさしさにつつまれて安心できるような暮らしの<br class="pc-br">
+                ための商品開発に取り組んできました。また、これからはあかちゃんだけでなく、<br class="pc-br">
+                ママやパパ、おじいちゃんおばあちゃんまで家族みんながやさしく幸せに暮らせる<br class="pc-br">
+                ような世界を創り出していくことがわたしたちの使命だと考えています。<br class="pc-br">
+                もっともっとやさしさでつつまれる世界を目指して。
+              </p>
+              <div class="btn-center">
+                <a href="#" target="_blank" rel="noopener" class="btn-for-section">私たちのミッションをもっと知る</a>
+              </div>
+
+            </div>
+            <div class="about-right">
+              <div class="about-img-left">
+                <img src="assets/images/hands-about.png" alt="手で包む画像">
+              </div>
+              <p>世界をやさしさでつつむ。</p>
+              <div class="about-img-right">
+                <img src="assets/images/baby-about.png" alt="赤ちゃん画像">
+              </div>
+            </div>
+          </div>
+          <!-- 背景 -->
+          <img class="bg-img-01" src="assets/images/blue-circle-bg.png" alt="背景青">
+          <img class="bg-img-02" src="assets/images/orange-circle-bg.png" alt="背景オレンジ">
+          <img class="bg-img-03" src="assets/images/orange-circle-bg.png" alt="背景オレンジ">
+          <img class="bg-img-04" src="assets/images/blue-circle-bg.png" alt="背景青">
+        </div>
+        
+      </section>
+      <section id="service" class="service section">
+        <div class="service-inner container sp-container">
+            <h2 class="section-title line">事業について</h2>
+            <p class="section-desc">TSUTSUMUではあかちゃんだけでなく、家族みんなが幸せになることを目指した事業を展開しています。</p>
+            <div class="services">
+              <div class="service-1">
+                <div class="service-1-left">
+                  <h3>1 ベビー用品開発事業</h3>
+                  <p class="service-desc">普段使用する衣類や消耗品を始め、知育玩具など、<br class="pc-br">
+                    あかちゃんの安心安全な成長をサポートする商品<br class="pc-br">
+                    の開発に取り組んでいます。</p>
+                </div>
+                <div class="service-1-right service-img">
+                  <img src="assets/images/service1.png" alt="事業１">
+                </div>
+              </div>
+              <div class="service-2">
+                <div class="service-2-left service-img">
+                  <img src="assets/images/service2.webp" alt="事業２">
+                </div>
+                <div class="service-2-right">
+                  <h3>2 フォトブック事業</h3>
+                  <p class="service-desc">
+                    大切な家族の記録をアプリとの連携で簡単に整理、共有できる<br class="pc-br">
+                    フォトブックのサービス開発に取り組んでいます。</p>
+                </div>
+              </div>
+              <div class="service-3">
+                <div class="service-3-left">
+                  <h3>3 コミュニティ事業</h3>
+                  <p class="service-desc">
+                    ママ同士の繋がりをつくり、育児の悩みや疑問を<br class="pc-br">
+                    解消することのできるコミュニティーサービスの開発<br class="pc-br">
+                    に取り組んでいます。
+                  </p>
+                </div>
+                <div class="service-3-right service-img">
+                  <img src="assets/images/service3.webp" alt="事業 3">
+                </div>
+              </div>
+              <div class="btn-center">
+                <a href="#" target="_blank" rel="noopener" class="btn-for-section">事業をもっと知る</a>
+              </div>
+
+            </div>
+        </div>
+      </section>
+      <section id="members" class="members section">
+        <div class="members-inner container sp-container">
+          <h2 class="section-title line">メンバー紹介</h2>
+          <p class="section-desc">TSUTSUMUではそれぞれの得意に合わせて活躍できる場が様々あります。
+          各領域でそれぞれの個性を活かし活躍するメンバーの紹介です。</p>
+          <div class="member-all">
+            <div class="swiper members-swiper">
+              <div class="swiper-wrapper">
+                <div class="member swiper-slide">
+                  <img src="assets/images/member1.png" alt="member1">
+                  <div class="member-desc">
+                    <p class="name">大井 由紀子</p>
+                    <p class="position">コミュニティ事業部</p>
+                    <p class="position">事業責任者</p>
+                  </div>
+                </div>
+
+                <div class="member swiper-slide">
+                  <img src="assets/images/member2.png" alt="member2">
+                  <div class="member-desc">
+                    <p class="name">遠藤 麻衣</p>
+                    <p class="position">広報</p>
+                    <p>PRブランディングマネージャー</p>
+                  </div>
+                </div>
+
+                <div class="member swiper-slide">
+                  <img src="assets/images/member3.png" alt="member3">
+                  <div class="member-desc">
+                    <p class="name">中野 静佳</p>
+                    <p class="position">フォトブック事業部</p>
+                    <p>カスタマーサポート</p>
+                  </div>
+                </div>
+
+                <div class="member swiper-slide">
+                  <img src="assets/images/member4.png" alt="member4">
+                  <div class="member-desc">
+                    <p class="name">堀田 なつき</p>
+                    <p class="position">フォトブック事業部</p>
+                    <p>デザイナー</p>
+                  </div>
+                </div>
+                
+              </div>
+
+              <!-- スライド矢印 -->
+              <div class="swiper-button-prev" aria-label="前へ"></div>
+              <div class="swiper-button-next" aria-label="次へ"></div>
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+          <div class="btn-center">
+            <a href="#" target="_blank" rel="noopener" class="btn-for-section">メンバーをもっと知る</a>
+          </div>
+
+          <!-- 背景 -->
+          <img class="bg-img-05" src="assets/images/blue-circle-bg.png" alt="背景青">
+          <img class="bg-img-06" src="assets/images/yellow-circle-bg.png" alt="背景黄色">
+          <img class="bg-img-07" src="assets/images/yellow-circle-bg.png" alt="背景黄色">
+          <img class="bg-img-08" src="assets/images/blue-circle-bg.png" alt="背景青">
+        </div>
+      </section>
+      <section id="work-env" class="work-env section">
+        <div class="work-env-inner container sp-container">
+          <h2 class="section-title line">働く環境</h2>
+          <p class="section-desc">TSUTSUMUでは、多種多様な働きかたに合わせて個人がバリューを発揮できるような、働き方のサポートを多数用意しております。</p>
+          <div class="work-envs">
+            <div class="flex-time">
+              <p>フレックスタイム制</p>
+              <img src="assets/images/flex-time.png" alt="フレックスタイム制">
+            </div>
+            <div class="daycare">
+              <p>社内託児所</p>
+              <img src="assets/images/daycare.png" alt="託児所">
+            </div>
+            <div class="remote-work">
+              <p>リモートワーク</p>
+              <img src="assets/images/remote.png" alt="リモートワーク">
+            </div>
+          </div>
+          <div class="btn-center">
+            <a href="#" target="_blank" rel="noopener" class="btn-for-section">働く環境をもっと知る</a>
+          </div>
+        </div>
+      </section>
+      <section id="recruit" class="recruit section">
+        <div class="container sp-container">
+          <h2 class="section-title line">募集職種</h2>
+          <p class="section-desc">TSUTSUMUでは新卒/既卒を問わず、様々な職種の人材を積極的に募集しております。<br class="pc-br">
+          TSUTSUMUが目指す世界に共感し、その実現を本気で一緒に目指せる方、
+          自身のバリューを思う存分に発揮されたい方のご応募をお待ちしております。</p>
+          <div class="recruit-inner">
+            <div class="recruit-left">
+              <a href="#" class="recruit-btn-arrow">エンジニア</a>
+              <a href="#" class="recruit-btn-arrow">マーケター</a>
+              <a href="#" class="recruit-btn-arrow">ディレクター</a>
+              <a href="#" class="recruit-btn-arrow">カスタマーサポート</a>
+              <a href="#" class="recruit-btn-arrow">UI/UX デザイナー</a>
+            </div>
+            <div class="recruit-right">
+              <a href="#" class="recruit-btn">募集要項</a>
+              <p>各職種ごとの詳細はこちら</p>
+              <img class="recruit-img-01" src="assets/images/man01.png" alt="働く人1">
+            </div>
+          </div>
+          <div class="btn-center entry-btn">
+            <a href="#" target="_blank" rel="noopener" class="entry-btn-arrow">Entry</a>
+            <p>エントリーする</p>
+            <p class="message">TSUTSUMUが目指す未来に少しでも興味を持っていただけましたら、ぜひご応募ください。</p>
+            <img class="recruit-img-02" src="assets/images/woman01.png" alt="働く人2">
+          </div>
+          
+
+          <!-- 背景 -->
+          <img class="bg-img-05" src="assets/images/blue-circle-bg.png" alt="背景青">
+          <img class="bg-img-06" src="assets/images/yellow-circle-bg.png" alt="背景黄色">
+        </div>
+      </section>
+
+    </main>
+    <footer class="site-footer background-image">
+        <div class="footer-inner container">
+          <nav>
+            <ul>
+              <li><a href="#">会社情報</a></li>
+              <li><a href="#">プライバシーポリシー</a></li>
+              <li><a href="#">特定商取引法に基づく表示</a></li>
+            </ul>
+          </nav>
+          <p class="copyright">&copy; 2025 TSUTSUMU inc.</p>
+        </div>
+
+    </footer>
+
+    <!-- jQueryの読み込み -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script type="text/javascript">
+      //jQueryの記述をここに書く
+      $(function() {
+  
+      });
+    </script>
+
+  </body>
+
+</html>
